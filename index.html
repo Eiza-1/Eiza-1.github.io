@@ -4,7 +4,21 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Anthony Mbagwu Portfolio</title>
-<meta name="description" content="Anthony Ndidi Mbagwu: software engineer and founder of Anchor, an open-source Windows optimization app.">
+<meta name="description" content="Software engineer in Abuja, Nigeria, and founder of Anchor, an open-source Windows optimizer. See my apps, developer tools and websites, with links to try each one.">
+<link rel="canonical" href="https://eiza-1.github.io/">
+<!-- Link preview (WhatsApp, LinkedIn, X, Discord). If the domain changes, update the URLs here. -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Anthony Mbagwu Portfolio">
+<meta property="og:title" content="Anthony Ndidi Mbagwu, Software Engineer">
+<meta property="og:description" content="Founder of Anchor, an open-source Windows optimizer. See my apps, developer tools and websites, with links to try each one.">
+<meta property="og:url" content="https://eiza-1.github.io/">
+<meta property="og:image" content="https://eiza-1.github.io/social-preview.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Anthony Ndidi Mbagwu, software engineer in Abuja, Nigeria, beside a terminal listing his projects: Anchor, MARS, Pad Companion, FitWit and Betara.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:creator" content="@NdidiInsight">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,500..800&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap">
@@ -34,6 +48,7 @@
   --step-3: clamp(2.6rem, 1.6rem + 4.6vw, 5rem);
   --radius: 10px;
   --lang-py: #3b76b0;
+  --lang-rust: #c9784f;
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
@@ -209,6 +224,7 @@ h2 { font-family: var(--font-display); font-stretch: 115%; font-weight: 750; fon
 .lp-meta .facts-row { display: inline-flex; flex-wrap: wrap; gap: 12px; align-items: center; }
 .lang { display: inline-flex; align-items: center; gap: 6px; }
 .lang i { width: 10px; height: 10px; border-radius: 50%; background: var(--lang-py); }
+.lang[data-lang="Rust"] i { background: var(--lang-rust); }
 .vis { border: 1px solid var(--line); border-radius: 999px; padding: 0 8px; font-size: 0.72rem; }
 .hit { border-color: var(--accent) !important; box-shadow: 0 0 0 3px var(--accent-soft); }
 .dimmed { opacity: 0.45; }
@@ -438,7 +454,7 @@ Studying B.Sc. Software Engineering (Miva Open University).</p>
       <div class="path">/project</div>
       <div style="min-width:0">
         <h2>Selected work</h2>
-        <p class="intro">Products, tools and apps from my own projects and internships. Each one links to the live site or the source code.</p>
+        <p class="intro">Products, tools, apps and websites from my own projects, client work and internships. Each one links to the live site or the source code.</p>
         <div class="projects">
           <article class="project featured" data-skills="TypeScript JavaScript HTML CSS Windows System optimization GitHub Full-stack development Frontend development">
             <div class="label">Founder &amp; lead developer · Aug 2025 – present</div>
@@ -453,6 +469,34 @@ Studying B.Sc. Software Engineering (Miva Open University).</p>
             </ul>
             <div class="tags"><span class="tag">TypeScript</span><span class="tag">JavaScript</span><span class="tag">HTML/CSS</span><span class="tag">Windows</span><span class="tag">Open source</span></div>
             <div class="lp-slot" data-preview="anchor"></div>
+          </article>
+          <article class="project" data-skills="JavaScript HTML CSS GitHub Frontend development Software testing">
+            <div class="label">Open source · 2026</div>
+            <h3>MARS</h3>
+            <p>A skill for Claude Code, Codex, Cursor and other coding agents. It has the agent plan first and keep changes small, and it stops secrets, private files and AI signatures before they reach your repo.</p>
+            <div class="tags"><span class="tag">Agent skill</span><span class="tag">Shell</span><span class="tag">Perl</span><span class="tag">Open source</span></div>
+            <div class="lp-slot" data-preview="mars"></div>
+          </article>
+          <article class="project" data-skills="JavaScript HTML CSS Windows GitHub Software testing">
+            <div class="label">Open source · 2026</div>
+            <h3>Pad Companion</h3>
+            <p>A Windows app that gives the Google Stadia controller a second life. Connect it over USB or Bluetooth and games see an Xbox 360 controller, with button mapping, performance modes and a Gemini overlay.</p>
+            <div class="tags"><span class="tag">Rust</span><span class="tag">Tauri</span><span class="tag">Windows</span><span class="tag">Open source</span></div>
+            <div class="lp-slot" data-preview="pad"></div>
+          </article>
+          <article class="project" data-skills="TypeScript HTML CSS SQL Database management GitHub Full-stack development Frontend development Software testing">
+            <div class="label">Built for Synapses Technology · 2026</div>
+            <h3>FitWit</h3>
+            <p>The launch website and waitlist for FitWit, a fitness app in development for iOS and Android. Visitors from West Africa and the rest of the world each see a version made for them.</p>
+            <div class="tags"><span class="tag">Next.js</span><span class="tag">TypeScript</span><span class="tag">Tailwind CSS</span><span class="tag">Supabase</span></div>
+            <div class="lp-slot" data-preview="fitwit"></div>
+          </article>
+          <article class="project" data-skills="TypeScript HTML CSS GitHub Frontend development">
+            <div class="label">Portfolio site · 2026</div>
+            <h3>Rt. Hon. Muktar Betara Aliyu,&nbsp;OON</h3>
+            <p>A portfolio site for a member of Nigeria's House of Representatives, with his mandates, films, photo archive and projects in each LGA. It reads in English, Hausa and Babur-Bura and has an audio guide.</p>
+            <div class="tags"><span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">Vite</span><span class="tag">Multilingual</span></div>
+            <div class="lp-slot" data-preview="betara"></div>
           </article>
           <article class="project" data-skills="Python Network security Threat detection GitHub">
             <div class="label">CodeAlpha internship · 2026</div>
@@ -602,6 +646,12 @@ const CONFIG = {
   // Project links. Leave one empty ("") to hide its preview card.
   anchorSite: "https://eiza-1.github.io/anchor/",
   anchorRepo: "",    // e.g. "https://github.com/Eiza-1/anchor"
+  marsSite: "https://eiza-1.github.io/mars/",
+  marsRepo: "https://github.com/Eiza-1/mars",
+  padSite: "https://eiza-1.github.io/stadia-pad-companion/download/",
+  padRepo: "https://github.com/Eiza-1/stadia-pad-companion",
+  fitwitSite: "https://fitwit-web.vercel.app/",
+  betaraSite: "https://eiza-1.github.io/betara-revamp/",
   analyzerRepo: "https://github.com/Eiza-1/CodeAlpha_ProjectName",
   coursesRepo: "https://github.com/Eiza-1/Student-course-management-GUI-APP",
   moodtunesSite: "https://moodtunes-omega.vercel.app/"
@@ -636,11 +686,15 @@ function repoPreview(url, lang) {
   try { const parts = new URL(url).pathname.split("/").filter(Boolean); owner = parts[0] || ""; repo = parts[1] || owner; } catch (e) {}
   return `<a class="lp lp-repo" href="${esc(url)}" target="_blank" rel="noopener" aria-label="View source: ${esc(owner)}/${esc(repo)}">
     <span class="lp-head">${REPO}<span><span class="owner">${esc(owner)} /</span> <b>${esc(repo)}</b></span></span>
-    <span class="lp-meta"><span class="facts-row">${lang ? `<span class="lang"><i></i>${esc(lang)}</span>` : ""}<span class="vis">Public</span></span><span class="lp-cta">View code <b>↗</b></span></span>
+    <span class="lp-meta"><span class="facts-row">${lang ? `<span class="lang" data-lang="${esc(lang)}"><i></i>${esc(lang)}</span>` : ""}<span class="vis">Public</span></span><span class="lp-cta">View code <b>↗</b></span></span>
   </a>`;
 }
 const PREVIEWS = {
   anchor:    [["site", CONFIG.anchorSite, "Visit the Anchor site"], ["repo", CONFIG.anchorRepo]],
+  mars:      [["site", CONFIG.marsSite, "Visit the MARS site"], ["repo", CONFIG.marsRepo]],
+  pad:       [["site", CONFIG.padSite, "Get Pad Companion"], ["repo", CONFIG.padRepo, "Rust"]],
+  fitwit:    [["site", CONFIG.fitwitSite, "Visit the site"]],
+  betara:    [["site", CONFIG.betaraSite, "Visit the site"]],
   analyzer:  [["repo", CONFIG.analyzerRepo, "Python"]],
   courses:   [["repo", CONFIG.coursesRepo]],
   moodtunes: [["site", CONFIG.moodtunesSite, "Try it live"]]
@@ -791,18 +845,22 @@ const COMMANDS = {
   whoami: () => "Anthony Ndidi Mbagwu\nSoftware developer, founder of Anchor.\nIT support + network security background.\nStudying B.Sc. Software Engineering (Miva Open University).",
   projects: () => [
     '<span class="acc">anchor</span>           open-source Windows optimizer · 50+ downloads',
+    '<span class="acc">mars</span>             clean-commit skill for coding agents · open source',
+    '<span class="acc">pad</span>              Pad Companion, Stadia controller app for Windows · Rust',
+    '<span class="acc">fitwit</span>           fitness app website · Synapses Technology',
+    '<span class="acc">betara</span>           portfolio site for Rt. Hon. Muktar Betara Aliyu, OON',
     '<span class="acc">analyzer</span>         Python network packet analyzer · CodeAlpha',
     '<span class="acc">courses</span>          student course management app · Java',
     '<span class="acc">moodtunes</span>        mood-based birthday playlist web app',
     '<span class="acc">sql</span>              database optimization · Digital Bridge Institute',
-    '<span class="dim">tip: run "open moodtunes" to get a project link</span>'
+    '<span class="dim">tip: run "open mars" to get a project link</span>'
   ].join("\n"),
   open: (arg) => {
-    const map = { anchor: CONFIG.anchorSite, analyzer: CONFIG.analyzerRepo, courses: CONFIG.coursesRepo, moodtunes: CONFIG.moodtunesSite };
+    const map = { anchor: CONFIG.anchorSite, mars: CONFIG.marsSite, pad: CONFIG.padSite, fitwit: CONFIG.fitwitSite, betara: CONFIG.betaraSite, analyzer: CONFIG.analyzerRepo, courses: CONFIG.coursesRepo, moodtunes: CONFIG.moodtunesSite };
     const key = (arg || "").toLowerCase();
-    if (!key) return 'usage: open &lt;anchor | analyzer | courses | moodtunes&gt;';
+    if (!key) return 'usage: open &lt;anchor | mars | pad | fitwit | betara | analyzer | courses | moodtunes&gt;';
     const url = map[key];
-    if (!url) return `No link for "${esc(key)}". Try: anchor, analyzer, courses, moodtunes.`;
+    if (!url) return `No link for "${esc(key)}". Try: anchor, mars, pad, fitwit, betara, analyzer, courses, moodtunes.`;
     return `<a href="${esc(url)}" target="_blank" rel="noopener" style="color:var(--term-accent)">${esc(url.replace("https://", ""))} ↗</a>  <span class="dim">tap to open</span>`;
   },
   experience: () => [
