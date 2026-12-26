@@ -477,21 +477,21 @@ Studying B.Sc. Software Engineering (Miva Open University).</p>
             <div class="tags"><span class="tag">Agent skill</span><span class="tag">Shell</span><span class="tag">Perl</span><span class="tag">Open source</span></div>
             <div class="lp-slot" data-preview="mars"></div>
           </article>
-          <article class="project" data-skills="JavaScript HTML CSS Windows GitHub Software testing">
+          <article class="project" data-skills="Rust JavaScript HTML CSS Windows GitHub Software testing">
             <div class="label">Open source · 2026</div>
             <h3>Pad Companion</h3>
             <p>A Windows app that gives the Google Stadia controller a second life. Connect it over USB or Bluetooth and games see an Xbox 360 controller, with button mapping, performance modes and a Gemini overlay.</p>
             <div class="tags"><span class="tag">Rust</span><span class="tag">Tauri</span><span class="tag">Windows</span><span class="tag">Open source</span></div>
             <div class="lp-slot" data-preview="pad"></div>
           </article>
-          <article class="project" data-skills="TypeScript HTML CSS SQL Database management GitHub Full-stack development Frontend development Software testing">
+          <article class="project" data-skills="TypeScript React Next.js HTML CSS SQL Database management GitHub Full-stack development Frontend development Software testing">
             <div class="label">Built for Synapses Technology · 2026</div>
             <h3>FitWit</h3>
             <p>The launch website and waitlist for FitWit, a fitness app in development for iOS and Android. Visitors from West Africa and the rest of the world each see a version made for them.</p>
             <div class="tags"><span class="tag">Next.js</span><span class="tag">TypeScript</span><span class="tag">Tailwind CSS</span><span class="tag">Supabase</span></div>
             <div class="lp-slot" data-preview="fitwit"></div>
           </article>
-          <article class="project" data-skills="TypeScript HTML CSS GitHub Frontend development">
+          <article class="project" data-skills="TypeScript React HTML CSS GitHub Frontend development">
             <div class="label">Portfolio site · 2026</div>
             <h3>Rt. Hon. Muktar Betara Aliyu,&nbsp;OON</h3>
             <p>A portfolio site for a member of Nigeria's House of Representatives, with his mandates, films, photo archive and projects in each LGA. It reads in English, Hausa and Babur-Bura and has an audio guide.</p>
@@ -658,7 +658,7 @@ const CONFIG = {
 };
 
 const SKILLS = {
-  "Development": ["TypeScript", "JavaScript", "Python", "Java", "SQL", "HTML", "CSS", "Full-stack development", "Frontend development", "Software testing", "Database management"],
+  "Development": ["TypeScript", "JavaScript", "Python", "Java", "Rust", "SQL", "HTML", "CSS", "React", "Next.js", "Full-stack development", "Frontend development", "Software testing", "Database management"],
   "Systems & IT": ["System optimization", "Windows", "IT support", "Troubleshooting", "Hardware support"],
   "Security": ["Network security", "Threat detection", "Firewall management", "VPN access control"],
   "Tools": ["GitHub", "Cisco Packet Tracer", "Cloud"]
@@ -1023,9 +1023,12 @@ const SKILL_INFO = {
   "JavaScript": { kind: "Language · 1995", what: "The programming language of the web. It makes pages interactive and now also powers servers, desktop apps and developer tools.", history: "Brendan Eich created it at Netscape in 1995, reportedly in about ten days. It was standardized as ECMAScript in 1997, and Node.js took it beyond the browser in 2009." },
   "Python": { kind: "Language · 1991", what: "A general-purpose language known for clean, readable code. It is widely used for automation, data work and security tooling.", history: "Guido van Rossum released the first version in 1991 and named it after the comedy group Monty Python, not the snake." },
   "Java": { kind: "Language · 1995", what: "A general-purpose, object-oriented language that runs on the Java Virtual Machine. It is widely used for desktop apps, Android apps and large business systems.", history: "James Gosling's team at Sun Microsystems created it, first calling it Oak, and released it in 1995 with the promise of write once, run anywhere. Oracle took it over when it acquired Sun in 2010." },
+  "Rust": { kind: "Language · 2015", what: "A fast systems language that catches memory mistakes while the code compiles, so programs run close to the hardware without a whole class of crashes and security bugs.", history: "Graydon Hoare started it as a side project in 2006 while working at Mozilla, which began sponsoring it in 2009. Version 1.0 arrived in May 2015." },
   "SQL": { kind: "Query language · 1970s", what: "The standard language for working with relational databases: storing, finding, joining and updating rows of data.", history: "Donald Chamberlin and Raymond Boyce developed it at IBM in the early 1970s, building on Edgar Codd's 1970 relational model. It became an ANSI standard in 1986." },
   "HTML": { kind: "Markup language · 1991", what: "The markup that gives every web page its structure: headings, paragraphs, links, images and forms.", history: "Tim Berners-Lee created it at CERN and published the first description of its tags in 1991. HTML5, the version used today, became a W3C standard in 2014." },
   "CSS": { kind: "Style sheet language · 1996", what: "Controls how web pages look: layout, colour, typography and spacing, adapted to every screen size.", history: "Håkon Wium Lie proposed it in 1994 while working at CERN, and CSS level 1 became a W3C recommendation in 1996." },
+  "React": { kind: "JavaScript library · 2013", what: "A library for building interfaces out of small, reusable components that update themselves when their data changes.", history: "Jordan Walke created it at Facebook, where it ran in the News Feed in 2011. It was released as open source in 2013." },
+  "Next.js": { kind: "React framework · 2016", what: "A framework that adds what React leaves out for a full website: page routing, server rendering, API routes and image optimization.", history: "Vercel, then called ZEIT, released it in October 2016. It has since become one of the most common ways to build with React." },
   "Full-stack development": { kind: "Practice", what: "Building both halves of an application: the front end people see and the back end that stores data and runs the logic.", history: "The role grew with web applications, as small teams needed engineers who could carry a feature from the database all the way to the screen." },
   "Frontend development": { kind: "Practice", what: "Building the part of a website or app that people see and use, with HTML, CSS and JavaScript, so it is fast, accessible and works on every device.", history: "It became its own discipline in the mid-2000s, after the term Ajax (2005) described web pages that update without a full reload." },
   "Software testing": { kind: "Practice", what: "Checking that software does what it should before real users depend on it, from single functions to complete user journeys.", history: "Glenford Myers' 1979 book The Art of Software Testing helped establish it as a discipline, arguing that a test's job is to find errors, not to prove there are none." },
