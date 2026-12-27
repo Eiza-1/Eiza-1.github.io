@@ -16,7 +16,7 @@
 <meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Anthony Ndidi Mbagwu, software engineer in Abuja, Nigeria, beside a terminal listing his projects: Anchor, MARS, Pad Companion, FitWit and Betara.">
+<meta property="og:image:alt" content="Anthony Ndidi Mbagwu, software engineer in Abuja, Nigeria, beside a terminal listing his projects: Anchor, Broom, MARS, Pad Companion, FitWit and Betara.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:creator" content="@NdidiInsight">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -182,6 +182,7 @@ h2 { font-family: var(--font-display); font-stretch: 115%; font-weight: 750; fon
 
 /* Work */
 .projects { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+.project:last-child:nth-child(even) { grid-column: 1 / -1; }
 @media (max-width: 760px) { .projects { grid-template-columns: minmax(0, 1fr); } }
 .project { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px; display: flex; flex-direction: column; gap: 10px; transition: border-color 0.2s, box-shadow 0.2s, opacity 0.2s; min-width: 0; }
 .project.featured { grid-column: 1 / -1; }
@@ -470,6 +471,13 @@ Studying B.Sc. Software Engineering (Miva Open University).</p>
             <div class="tags"><span class="tag">TypeScript</span><span class="tag">JavaScript</span><span class="tag">HTML/CSS</span><span class="tag">Windows</span><span class="tag">Open source</span></div>
             <div class="lp-slot" data-preview="anchor"></div>
           </article>
+          <article class="project" data-skills="Rust JavaScript HTML CSS Windows System optimization GitHub Software testing">
+            <div class="label">Open source · 2026</div>
+            <h3>Broom</h3>
+            <p>A desktop app that frees disk space from a plain request like "clean my rust env". It shows you the plan first and deletes nothing until you approve it. It runs entirely on your computer.</p>
+            <div class="tags"><span class="tag">Rust</span><span class="tag">Windows</span><span class="tag">macOS</span><span class="tag">Linux</span></div>
+            <div class="lp-slot" data-preview="broom"></div>
+          </article>
           <article class="project" data-skills="JavaScript HTML CSS GitHub Frontend development Software testing">
             <div class="label">Open source · 2026</div>
             <h3>MARS</h3>
@@ -646,6 +654,8 @@ const CONFIG = {
   // Project links. Leave one empty ("") to hide its preview card.
   anchorSite: "https://eiza-1.github.io/anchor/",
   anchorRepo: "",    // e.g. "https://github.com/Eiza-1/anchor"
+  broomSite: "https://eiza-1.github.io/broom/",
+  broomRepo: "https://github.com/Eiza-1/broom",
   marsSite: "https://eiza-1.github.io/mars/",
   marsRepo: "https://github.com/Eiza-1/mars",
   padSite: "https://eiza-1.github.io/stadia-pad-companion/download/",
@@ -691,6 +701,7 @@ function repoPreview(url, lang) {
 }
 const PREVIEWS = {
   anchor:    [["site", CONFIG.anchorSite, "Visit the Anchor site"], ["repo", CONFIG.anchorRepo]],
+  broom:     [["site", CONFIG.broomSite, "Get Broom"], ["repo", CONFIG.broomRepo, "Rust"]],
   mars:      [["site", CONFIG.marsSite, "Visit the MARS site"], ["repo", CONFIG.marsRepo]],
   pad:       [["site", CONFIG.padSite, "Get Pad Companion"], ["repo", CONFIG.padRepo, "Rust"]],
   fitwit:    [["site", CONFIG.fitwitSite, "Visit the site"]],
@@ -845,6 +856,7 @@ const COMMANDS = {
   whoami: () => "Anthony Ndidi Mbagwu\nSoftware developer, founder of Anchor.\nIT support + network security background.\nStudying B.Sc. Software Engineering (Miva Open University).",
   projects: () => [
     '<span class="acc">anchor</span>           open-source Windows optimizer · 50+ downloads',
+    '<span class="acc">broom</span>            disk cleaner for Windows, macOS and Linux · Rust',
     '<span class="acc">mars</span>             clean-commit skill for coding agents · open source',
     '<span class="acc">pad</span>              Pad Companion, Stadia controller app for Windows · Rust',
     '<span class="acc">fitwit</span>           fitness app website · Synapses Technology',
@@ -856,11 +868,11 @@ const COMMANDS = {
     '<span class="dim">tip: run "open mars" to get a project link</span>'
   ].join("\n"),
   open: (arg) => {
-    const map = { anchor: CONFIG.anchorSite, mars: CONFIG.marsSite, pad: CONFIG.padSite, fitwit: CONFIG.fitwitSite, betara: CONFIG.betaraSite, analyzer: CONFIG.analyzerRepo, courses: CONFIG.coursesRepo, moodtunes: CONFIG.moodtunesSite };
+    const map = { anchor: CONFIG.anchorSite, broom: CONFIG.broomSite, mars: CONFIG.marsSite, pad: CONFIG.padSite, fitwit: CONFIG.fitwitSite, betara: CONFIG.betaraSite, analyzer: CONFIG.analyzerRepo, courses: CONFIG.coursesRepo, moodtunes: CONFIG.moodtunesSite };
     const key = (arg || "").toLowerCase();
-    if (!key) return 'usage: open &lt;anchor | mars | pad | fitwit | betara | analyzer | courses | moodtunes&gt;';
+    if (!key) return 'usage: open &lt;anchor | broom | mars | pad | fitwit | betara | analyzer | courses | moodtunes&gt;';
     const url = map[key];
-    if (!url) return `No link for "${esc(key)}". Try: anchor, mars, pad, fitwit, betara, analyzer, courses, moodtunes.`;
+    if (!url) return `No link for "${esc(key)}". Try: anchor, broom, mars, pad, fitwit, betara, analyzer, courses, moodtunes.`;
     return `<a href="${esc(url)}" target="_blank" rel="noopener" style="color:var(--term-accent)">${esc(url.replace("https://", ""))} ↗</a>  <span class="dim">tap to open</span>`;
   },
   experience: () => [
